@@ -1,0 +1,8 @@
+{
+  "name": "WinPatch Auto V3.1",
+  "description": "Enterprise-grade Windows patch automation dashboard and script generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
